@@ -53,3 +53,8 @@ print("\nCopying static files...")
 shutil.copytree(STATIC_SOURCE, DOCS_DIR / 'static')
 print(f"Copied static files to: {DOCS_DIR / 'static'}")
 
+# Write CNAME for GitHub Pages custom domain
+with open(DOCS_DIR / 'CNAME', 'w') as f:
+    f.write('cvdiegolopez.eu\n')
+print("Created CNAME for custom domain")
+
